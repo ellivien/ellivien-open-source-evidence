@@ -24,13 +24,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  publish:
+  build:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out the evidence dashboard
         uses: actions/checkout@v6
@@ -43,6 +40,14 @@ jobs:
         with:
           path: docs
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Publish the dashboard
         id: deployment
         uses: actions/deploy-pages@v4
