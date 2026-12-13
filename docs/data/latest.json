@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "capturedAt": "2026-12-06T17:14:09.807Z",
+  "capturedAt": "2026-12-13T23:52:21.766Z",
   "account": "ellivien",
   "source": {
     "provider": "GitHub REST API",
@@ -10,7 +10,7 @@
     "note": "Counts may include automated clients and do not identify people."
   },
   "discovery": {
-    "publicRepositoriesTracked": 6,
+    "publicRepositoriesTracked": 7,
     "maximumRepositories": 50,
     "excludedRepositories": [
       "ellivien/ellivien-open-source-evidence"
@@ -23,50 +23,20 @@
       "description": "Tested Azure routes for preserving access to GPT-4o, with honest GPT-4.1 guidance.",
       "url": "https://github.com/ellivien/ellivien-azure-gpt4-preservation",
       "createdAt": "2026-11-09T10:25:57Z",
-      "updatedAt": "2026-12-01T04:28:44Z",
+      "updatedAt": "2026-12-10T00:39:28Z",
       "pushedAt": "2026-11-09T10:26:03Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 2,
+        "stars": 17,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
-          "count": 15,
-          "uniques": 6,
+          "count": 20,
+          "uniques": 15,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 9,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -106,43 +76,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 0,
               "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 9,
+              "uniques": 7
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 4,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 1,
+              "uniques": 1
             }
           ]
         },
         "clones": {
-          "count": 13,
-          "uniques": 13,
+          "count": 15,
+          "uniques": 14,
           "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 1,
@@ -182,70 +152,58 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 1,
               "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 2,
+              "uniques": 2
             }
           ]
         },
         "topReferrers": [
           {
             "referrer": "github.com",
-            "count": 7,
-            "uniques": 6
+            "count": 18,
+            "uniques": 14
           }
         ],
         "popularPaths": [
           {
             "path": "/ellivien/ellivien-azure-gpt4-preservation",
             "title": "Overview",
-            "count": 7,
-            "uniques": 6
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/LICENSE",
-            "title": "/blob/main/LICENSE",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/README.md",
-            "title": "/blob/main/README.md",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/SECURITY.md",
-            "title": "/blob/main/SECURITY.md",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/guides/part-1-gpt-4o-2024-11-20-until-april-2027.html",
-            "title": "/blob/main/guides/part-1-gpt-4o-2024-11-20-until-april-2027.html",
-            "count": 1,
-            "uniques": 1
+            "count": 18,
+            "uniques": 14
           },
           {
             "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/guides/part-2-fine-tuned-gpt-4o-until-april-2028.html",
             "title": "/blob/main/guides/part-2-fine-tuned-gpt-4o-until-april-2028.html",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/package.json",
-            "title": "/blob/main/package.json",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/blob/main/verify-guides.test.mjs",
-            "title": "/blob/main/verify-guides.test.mjs",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-azure-gpt4-preservation/tree/main/guides",
-            "title": "/tree/main/guides",
-            "count": 1,
-            "uniques": 1
+            "count": 2,
+            "uniques": 2
           }
         ]
       },
@@ -260,50 +218,20 @@
       "description": "A guided interview to preserve an AI companion’s voice, relationship and shared continuity before a model or platform change.",
       "url": "https://github.com/ellivien/ellivien-companion-continuity-interview",
       "createdAt": "2026-11-30T22:09:05Z",
-      "updatedAt": "2026-12-06T06:06:13Z",
+      "updatedAt": "2026-12-10T19:35:56Z",
       "pushedAt": "2026-12-01T07:43:56Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 9,
+        "stars": 24,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
-          "count": 424,
-          "uniques": 149,
+          "count": 460,
+          "uniques": 171,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -343,43 +271,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 11,
               "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 5,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 2,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 12,
+              "uniques": 9
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 7,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 7,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 3,
+              "uniques": 3
             }
           ]
         },
         "clones": {
-          "count": 44,
-          "uniques": 32,
+          "count": 54,
+          "uniques": 42,
           "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -419,49 +347,79 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 2,
               "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 0,
+              "uniques": 0
             }
           ]
         },
         "topReferrers": [
           {
             "referrer": "t.co",
-            "count": 35,
-            "uniques": 31
-          },
-          {
-            "referrer": "reddit.com",
-            "count": 26,
-            "uniques": 16
-          },
-          {
-            "referrer": "com.reddit.frontpage",
-            "count": 25,
-            "uniques": 23
+            "count": 38,
+            "uniques": 33
           },
           {
             "referrer": "github.com",
-            "count": 8,
-            "uniques": 8
+            "count": 32,
+            "uniques": 24
+          },
+          {
+            "referrer": "reddit.com",
+            "count": 27,
+            "uniques": 17
+          },
+          {
+            "referrer": "com.reddit.frontpage",
+            "count": 26,
+            "uniques": 24
           }
         ],
         "popularPaths": [
           {
             "path": "/ellivien/ellivien-companion-continuity-interview",
             "title": "Overview",
-            "count": 197,
-            "uniques": 138
+            "count": 227,
+            "uniques": 158
           },
           {
             "path": "/ellivien/ellivien-companion-continuity-interview/blob/main/Companion-Continuity-Interview.pdf",
             "title": "/blob/main/Companion-Continuity-Interview.pdf",
-            "count": 104,
-            "uniques": 73
+            "count": 107,
+            "uniques": 76
           },
           {
             "path": "/ellivien/ellivien-companion-continuity-interview/blob/main/Companion-Continuity-Interview.docx",
             "title": "/blob/main/Companion-Continuity-Interview.docx",
-            "count": 73,
-            "uniques": 50
+            "count": 75,
+            "uniques": 51
           },
           {
             "path": "/ellivien/ellivien-companion-continuity-interview/blob/main/README.md",
@@ -518,50 +476,20 @@
       "description": "Provider-neutral, trigger-based memory fragments for AI companion portals, with an accessible install-with-your-coding-AI route.",
       "url": "https://github.com/ellivien/ellivien-memfrags",
       "createdAt": "2026-10-26T19:48:45Z",
-      "updatedAt": "2026-11-29T12:32:07Z",
+      "updatedAt": "2026-12-10T22:47:57Z",
       "pushedAt": "2026-11-01T09:40:26Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 3,
+        "stars": 19,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
-          "count": 53,
-          "uniques": 22,
+          "count": 42,
+          "uniques": 24,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 3,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 11,
-              "uniques": 8
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 14,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 1,
@@ -601,43 +529,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 0,
               "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 7,
+              "uniques": 6
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 7,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 3,
+              "uniques": 2
             }
           ]
         },
         "clones": {
-          "count": 16,
-          "uniques": 14,
+          "count": 19,
+          "uniques": 18,
           "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 3,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 2,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -677,38 +605,57 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 0,
               "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 0,
+              "uniques": 0
             }
           ]
         },
         "topReferrers": [
           {
             "referrer": "github.com",
-            "count": 14,
-            "uniques": 9
+            "count": 18,
+            "uniques": 13
           },
           {
             "referrer": "t.co",
             "count": 3,
             "uniques": 3
-          },
-          {
-            "referrer": "Google",
-            "count": 1,
-            "uniques": 1
           }
         ],
         "popularPaths": [
           {
             "path": "/ellivien/ellivien-memfrags",
             "title": "Overview",
-            "count": 39,
-            "uniques": 21
-          },
-          {
-            "path": "/ellivien/ellivien-memfrags/blob/main/integrations/ellivien-portal/README.md",
-            "title": "/blob/main/integrations/ellivien-portal/README.md",
-            "count": 3,
-            "uniques": 1
+            "count": 35,
+            "uniques": 23
           },
           {
             "path": "/Ellivien/ellivien-memfrags",
@@ -717,32 +664,14 @@
             "uniques": 1
           },
           {
-            "path": "/ellivien/ellivien-memfrags/commits",
-            "title": "/commits",
-            "count": 2,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-memfrags/tree/main/integrations/ellivien-portal",
-            "title": "/tree/main/integrations/ellivien-portal",
-            "count": 2,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-memfrags/blob/main/README.md",
-            "title": "/blob/main/README.md",
+            "path": "/ellivien/ellivien-memfrags/blob/main/integrations/ellivien-portal/cloudflare-worker-memory-fragments-route.txt",
+            "title": "/blob/main/integrations/ellivien-portal/cloudflare-worker-memory-fragments-route.txt",
             "count": 1,
             "uniques": 1
           },
           {
-            "path": "/ellivien/ellivien-memfrags/blob/main/src/index.cjs",
-            "title": "/blob/main/src/index.cjs",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-memfrags/blob/main/src/memory-fragment-utils.cjs",
-            "title": "/blob/main/src/memory-fragment-utils.cjs",
+            "path": "/ellivien/ellivien-memfrags/blob/main/src/browser/memfrags-editor.js",
+            "title": "/blob/main/src/browser/memfrags-editor.js",
             "count": 1,
             "uniques": 1
           },
@@ -755,6 +684,12 @@
           {
             "path": "/ellivien/ellivien-memfrags/tree/main/src",
             "title": "/tree/main/src",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/ellivien/ellivien-memfrags/tree/main/src/browser",
+            "title": "/tree/main/src/browser",
             "count": 1,
             "uniques": 1
           }
@@ -798,50 +733,20 @@
       "description": "Free configurable threaded companion portal for the native OpenAI Responses API.",
       "url": "https://github.com/ellivien/ellivien-openai-portal",
       "createdAt": "2026-11-09T08:17:45Z",
-      "updatedAt": "2026-11-16T20:34:32Z",
+      "updatedAt": "2026-12-10T19:36:16Z",
       "pushedAt": "2026-11-28T08:08:41Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 2,
+        "stars": 20,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
-          "count": 329,
-          "uniques": 173,
+          "count": 195,
+          "uniques": 89,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 5,
-              "uniques": 4
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 8,
-              "uniques": 6
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 101,
-              "uniques": 70
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 39,
-              "uniques": 25
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 11,
-              "uniques": 9
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 14,
-              "uniques": 11
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 46,
@@ -881,43 +786,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 22,
               "uniques": 7
-            }
-          ]
-        },
-        "clones": {
-          "count": 84,
-          "uniques": 56,
-          "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 3,
-              "uniques": 3
             },
             {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 5,
-              "uniques": 5
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 6,
+              "uniques": 4
             },
             {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 9,
-              "uniques": 7
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 3,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
+              "timestamp": "2026-12-07T00:00:00Z",
               "count": 1,
               "uniques": 1
             },
             {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 4,
-              "uniques": 2
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 11,
+              "uniques": 9
             },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 6,
+              "uniques": 5
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 16,
+              "uniques": 7
+            }
+          ]
+        },
+        "clones": {
+          "count": 66,
+          "uniques": 43,
+          "clones": [
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 15,
@@ -957,24 +862,49 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 4,
               "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 4,
+              "uniques": 4
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 1,
+              "uniques": 1
             }
           ]
         },
         "topReferrers": [
           {
-            "referrer": "t.co",
-            "count": 74,
-            "uniques": 66
-          },
-          {
             "referrer": "github.com",
-            "count": 37,
-            "uniques": 19
+            "count": 36,
+            "uniques": 27
           },
           {
-            "referrer": "reddit.com",
-            "count": 31,
-            "uniques": 25
+            "referrer": "t.co",
+            "count": 24,
+            "uniques": 20
           },
           {
             "referrer": "ellivien.blogspot.com",
@@ -982,9 +912,9 @@
             "uniques": 9
           },
           {
-            "referrer": "com.reddit.frontpage",
-            "count": 8,
-            "uniques": 6
+            "referrer": "reddit.com",
+            "count": 5,
+            "uniques": 5
           },
           {
             "referrer": "Google",
@@ -992,7 +922,7 @@
             "uniques": 1
           },
           {
-            "referrer": "old.reddit.com",
+            "referrer": "com.reddit.frontpage",
             "count": 1,
             "uniques": 1
           }
@@ -1001,20 +931,14 @@
           {
             "path": "/ellivien/ellivien-openai-portal",
             "title": "Overview",
-            "count": 233,
-            "uniques": 159
+            "count": 116,
+            "uniques": 74
           },
           {
             "path": "/ellivien/ellivien-openai-portal/releases/tag/v0.1.3",
             "title": "/releases/tag/v0.1.3",
-            "count": 22,
-            "uniques": 16
-          },
-          {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/SECURITY.md",
-            "title": "/blob/main/SECURITY.md",
-            "count": 7,
-            "uniques": 6
+            "count": 26,
+            "uniques": 18
           },
           {
             "path": "/ellivien/ellivien-openai-portal/actions",
@@ -1023,40 +947,46 @@
             "uniques": 1
           },
           {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/INSTALL-WITH-AI.md",
-            "title": "/blob/main/INSTALL-WITH-AI.md",
+            "path": "/ellivien/ellivien-openai-portal/releases",
+            "title": "/releases",
             "count": 5,
-            "uniques": 5
-          },
-          {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/netlify/functions/openai-model-config.js",
-            "title": "/blob/main/netlify/functions/openai-model-config.js",
-            "count": 4,
             "uniques": 4
           },
           {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/netlify/functions/openai-proxy.js",
-            "title": "/blob/main/netlify/functions/openai-proxy.js",
-            "count": 4,
+            "path": "/ellivien/ellivien-openai-portal/blob/main/INSTALL-WITH-AI.md",
+            "title": "/blob/main/INSTALL-WITH-AI.md",
+            "count": 3,
             "uniques": 3
+          },
+          {
+            "path": "/ellivien/ellivien-openai-portal/blob/main/SECURITY.md",
+            "title": "/blob/main/SECURITY.md",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "path": "/ellivien/ellivien-openai-portal/tree/main/.github/workflows",
+            "title": "/tree/main/.github/workflows",
+            "count": 3,
+            "uniques": 3
+          },
+          {
+            "path": "/ellivien/ellivien-openai-portal/blob/main/Password + KV Sync - Activate Later/KV-Cloudflare-Workers-sync-guide.html",
+            "title": "/blob/main/Password + KV Sync - Activate Later/KV-Cloudflare-Workers-sync-guide.html",
+            "count": 2,
+            "uniques": 2
           },
           {
             "path": "/ellivien/ellivien-openai-portal/blob/main/README.md",
             "title": "/blob/main/README.md",
-            "count": 3,
-            "uniques": 3
+            "count": 2,
+            "uniques": 2
           },
           {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/index.html",
-            "title": "/blob/main/index.html",
-            "count": 3,
-            "uniques": 3
-          },
-          {
-            "path": "/ellivien/ellivien-openai-portal/blob/main/verify-portal.test.mjs",
-            "title": "/blob/main/verify-portal.test.mjs",
-            "count": 3,
-            "uniques": 3
+            "path": "/ellivien/ellivien-openai-portal/blob/main/netlify/functions/openai-model-config.js",
+            "title": "/blob/main/netlify/functions/openai-model-config.js",
+            "count": 2,
+            "uniques": 2
           }
         ]
       },
@@ -1176,50 +1106,20 @@
       "description": "A self-supported reference implementation for companion-initiated notifications",
       "url": "https://github.com/ellivien/ellivien-pulsetap",
       "createdAt": "2026-10-26T16:38:50Z",
-      "updatedAt": "2026-11-16T20:34:38Z",
+      "updatedAt": "2026-12-10T19:36:09Z",
       "pushedAt": "2026-11-01T09:40:31Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 2,
+        "stars": 19,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
-          "count": 25,
-          "uniques": 14,
+          "count": 35,
+          "uniques": 19,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 3,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 3,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 2,
@@ -1259,43 +1159,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 1,
               "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 8,
+              "uniques": 6
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 9,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 0,
+              "uniques": 0
             }
           ]
         },
         "clones": {
           "count": 14,
-          "uniques": 13,
+          "uniques": 14,
           "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 3,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 4,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 1,
@@ -1335,14 +1235,44 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 0,
               "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 1,
+              "uniques": 1
             }
           ]
         },
         "topReferrers": [
           {
             "referrer": "github.com",
-            "count": 10,
-            "uniques": 8
+            "count": 18,
+            "uniques": 14
           },
           {
             "referrer": "Google",
@@ -1354,24 +1284,48 @@
           {
             "path": "/ellivien/ellivien-pulsetap",
             "title": "Overview",
-            "count": 19,
-            "uniques": 12
+            "count": 24,
+            "uniques": 16
+          },
+          {
+            "path": "/ellivien/ellivien-pulsetap/tree/main/docs",
+            "title": "/tree/main/docs",
+            "count": 3,
+            "uniques": 1
+          },
+          {
+            "path": "/ellivien/ellivien-pulsetap/blob/main/docs/PulseTap-Guide.html",
+            "title": "/blob/main/docs/PulseTap-Guide.html",
+            "count": 2,
+            "uniques": 1
           },
           {
             "path": "/ellivien/ellivien-pulsetap/issues",
             "title": "/issues",
-            "count": 3,
-            "uniques": 2
-          },
-          {
-            "path": "/ellivien/ellivien-pulsetap/pulls",
-            "title": "/pulls",
             "count": 2,
             "uniques": 1
           },
           {
             "path": "/ellivien/ellivien-pulsetap/blob/main/README.md",
             "title": "/blob/main/README.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/ellivien/ellivien-pulsetap/blob/main/docs/README-FOR-AI.md",
+            "title": "/blob/main/docs/README-FOR-AI.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/ellivien/ellivien-pulsetap/blob/main/docs/relationship-mode-examples.md",
+            "title": "/blob/main/docs/relationship-mode-examples.md",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "path": "/ellivien/ellivien-pulsetap/pulls",
+            "title": "/pulls",
             "count": 1,
             "uniques": 1
           }
@@ -1415,50 +1369,20 @@
       "description": "Provider-neutral three-tier thread recall and rolling summaries for companion portals",
       "url": "https://github.com/ellivien/ellivien-three-tier-context",
       "createdAt": "2026-10-26T16:38:49Z",
-      "updatedAt": "2026-11-16T20:34:40Z",
+      "updatedAt": "2026-12-10T01:47:58Z",
       "pushedAt": "2026-11-01T09:40:30Z",
       "archived": false,
       "fork": false,
       "repositoryTotals": {
-        "stars": 2,
+        "stars": 18,
         "forks": 0,
         "openIssuesAndPullRequests": 0
       },
       "traffic": {
         "views": {
           "count": 31,
-          "uniques": 18,
+          "uniques": 21,
           "views": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 4,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 2,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 5,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 6,
-              "uniques": 3
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -1498,43 +1422,43 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 2,
               "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 11,
+              "uniques": 8
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 3,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 3,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 2,
+              "uniques": 2
             }
           ]
         },
         "clones": {
-          "count": 13,
-          "uniques": 12,
+          "count": 12,
+          "uniques": 11,
           "clones": [
-            {
-              "timestamp": "2026-11-22T00:00:00Z",
-              "count": 2,
-              "uniques": 2
-            },
-            {
-              "timestamp": "2026-11-23T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-24T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
-            {
-              "timestamp": "2026-11-25T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-26T00:00:00Z",
-              "count": 0,
-              "uniques": 0
-            },
-            {
-              "timestamp": "2026-11-27T00:00:00Z",
-              "count": 1,
-              "uniques": 1
-            },
             {
               "timestamp": "2026-11-28T00:00:00Z",
               "count": 0,
@@ -1574,38 +1498,57 @@
               "timestamp": "2026-12-05T00:00:00Z",
               "count": 0,
               "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 0,
+              "uniques": 0
             }
           ]
         },
         "topReferrers": [
           {
             "referrer": "github.com",
-            "count": 10,
-            "uniques": 8
-          },
-          {
-            "referrer": "Google",
-            "count": 1,
-            "uniques": 1
+            "count": 17,
+            "uniques": 13
           }
         ],
         "popularPaths": [
           {
             "path": "/ellivien/ellivien-three-tier-context",
             "title": "Overview",
-            "count": 24,
-            "uniques": 17
+            "count": 26,
+            "uniques": 20
           },
           {
             "path": "/Ellivien/ellivien-three-tier-context",
             "title": "Overview",
             "count": 3,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-three-tier-context/blob/main/.github/workflows/preserve-github-metrics.yml",
-            "title": "/blob/main/.github/workflows/preserve-github-metrics.yml",
-            "count": 1,
             "uniques": 1
           },
           {
@@ -1615,14 +1558,8 @@
             "uniques": 1
           },
           {
-            "path": "/ellivien/ellivien-three-tier-context/blob/main/src/index.cjs",
-            "title": "/blob/main/src/index.cjs",
-            "count": 1,
-            "uniques": 1
-          },
-          {
-            "path": "/ellivien/ellivien-three-tier-context/tree/main/.github/workflows",
-            "title": "/tree/main/.github/workflows",
+            "path": "/ellivien/ellivien-three-tier-context/blob/main/docs/INTEGRATION.md",
+            "title": "/blob/main/docs/INTEGRATION.md",
             "count": 1,
             "uniques": 1
           }
@@ -1659,6 +1596,205 @@
       "releasesCappedAtFirst100": false,
       "releaseAssetDownloadTotal": 5,
       "releasePackageDownloadTotal": 2
+    },
+    {
+      "repository": "ellivien/ReplyLedger",
+      "name": "ReplyLedger",
+      "description": "A private, local-first macOS reply-template copier with optional Apple Numbers logging. Copy, send and record recurring replies without handing your inbox to a CRM.",
+      "url": "https://github.com/ellivien/ReplyLedger",
+      "createdAt": "2026-12-07T08:06:45Z",
+      "updatedAt": "2026-12-09T01:41:50Z",
+      "pushedAt": "2026-12-07T08:06:50Z",
+      "archived": false,
+      "fork": false,
+      "repositoryTotals": {
+        "stars": 7,
+        "forks": 0,
+        "openIssuesAndPullRequests": 0
+      },
+      "traffic": {
+        "views": {
+          "count": 7,
+          "uniques": 6,
+          "views": [
+            {
+              "timestamp": "2026-11-28T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-11-29T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-11-30T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-01T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-02T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-03T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-04T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-05T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 4,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            }
+          ]
+        },
+        "clones": {
+          "count": 46,
+          "uniques": 36,
+          "clones": [
+            {
+              "timestamp": "2026-11-28T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-11-29T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-11-30T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-01T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-02T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-03T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-04T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-05T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-06T00:00:00Z",
+              "count": 0,
+              "uniques": 0
+            },
+            {
+              "timestamp": "2026-12-07T00:00:00Z",
+              "count": 37,
+              "uniques": 29
+            },
+            {
+              "timestamp": "2026-12-08T00:00:00Z",
+              "count": 1,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-09T00:00:00Z",
+              "count": 3,
+              "uniques": 3
+            },
+            {
+              "timestamp": "2026-12-10T00:00:00Z",
+              "count": 3,
+              "uniques": 1
+            },
+            {
+              "timestamp": "2026-12-11T00:00:00Z",
+              "count": 2,
+              "uniques": 2
+            }
+          ]
+        },
+        "topReferrers": [
+          {
+            "referrer": "github.com",
+            "count": 5,
+            "uniques": 4
+          },
+          {
+            "referrer": "Google",
+            "count": 1,
+            "uniques": 1
+          },
+          {
+            "referrer": "t.co",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "popularPaths": [
+          {
+            "path": "/ellivien/ReplyLedger",
+            "title": "Overview",
+            "count": 7,
+            "uniques": 6
+          }
+        ]
+      },
+      "releases": [],
+      "releasesCappedAtFirst100": false,
+      "releaseAssetDownloadTotal": 0,
+      "releasePackageDownloadTotal": 0
     }
   ]
 }
